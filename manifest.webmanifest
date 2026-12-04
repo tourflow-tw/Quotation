@@ -1,10 +1,10 @@
 {
-  "id": "./",
+  "id": "/Quotation/",
   "name": "旅行社報價工作台",
   "short_name": "報價工作台",
   "lang": "zh-Hant",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/Quotation/",
+  "scope": "/Quotation/",
   "display": "standalone",
   "background_color": "#eef2f6",
   "theme_color": "#17334d",
